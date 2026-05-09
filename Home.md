@@ -1,21 +1,64 @@
-# RuinedCollections Wiki
+# RuinedCollections
 
-RuinedCollections is a configurable Paper collections plugin for Minecraft servers.
+[![Release](https://img.shields.io/github/v/release/Riqqqque/RuinedCollections?label=release)](https://github.com/Riqqqque/RuinedCollections/releases/latest)
+[![Paper](https://img.shields.io/badge/Paper-1.21%2B-2f3136)](https://papermc.io/)
+[![Java](https://img.shields.io/badge/Java-21%2B-b07219)](https://adoptium.net/)
+[![License](https://img.shields.io/badge/license-free%20use%2C%20no%20resale-blue)](https://github.com/Riqqqque/RuinedCollections/blob/main/LICENSE)
 
-Start here:
+RuinedCollections is a configurable Paper collections plugin for Minecraft servers that want SkyBlock-style progression without getting trapped in one fixed setup.
 
-- [Configuration](Configuration)
-- [Collections](Collections)
-- [Commands](Commands)
-- [Rewards](Rewards)
-- [Menus](Menus)
-- [Placeholders](Placeholders)
-- [Storage and Migrations](Storage-and-Migrations)
-- [Custom Items and Blocks](Custom-Items-and-Blocks)
-- [Performance and Safety](Performance-and-Safety)
+## Start Here
 
-Useful links:
+| Goal | Page |
+| --- | --- |
+| Install the plugin | [Installation](Installation) |
+| Make a collection | [Collections](Collections) |
+| Copy working examples | [Collection Examples](Collection-Examples) |
+| Learn admin commands | [Commands](Commands) |
+| Add rewards | [Rewards](Rewards) |
+| Customize the menu | [Menus](Menus) |
+| Use PlaceholderAPI | [Placeholders](Placeholders) |
+| Move or back up data | [Storage and Migrations](Storage-and-Migrations) |
+| Use custom items or blocks | [Custom Items and Blocks](Custom-Items-and-Blocks) |
+| Run this on a bigger server | [Performance and Safety](Performance-and-Safety) |
+| Fix an issue | [Troubleshooting](Troubleshooting) |
+
+## What It Can Do
+
+| System | Support |
+| --- | --- |
+| Collection goals | From tiny starter goals to billion-scale grinds |
+| Progress sources | Block break, entity kill, item pickup, craft, fish, manual |
+| Rewards | Messages, broadcasts, commands, Vault economy |
+| Custom items | Material, custom model data, display name, persistent data |
+| Custom blocks | Manual progress and external command workflows |
+| Storage | SQLite for small servers, MySQL/MariaDB for large servers |
+| Admin tools | Validate, reload, create, delete, edit progress, export, import |
+| Integrations | PlaceholderAPI, Vault, command-based LuckPerms support |
+
+## Fastest Working Setup
+
+```text
+/rc create oak_log OAK_LOG &6Oak Log
+/rc tier add oak_log IV 1000
+/rc reward add-command oak_log IV console give %player% oak_log 64
+/rc validate
+/rc reload
+/collections
+```
+
+## Recommended Admin Flow
+
+1. Create or edit collection files.
+2. Run `/rc validate`.
+3. Test rewards with `/rc set` on an admin account.
+4. Export before big changes.
+5. Use MySQL for large public servers.
+6. Keep custom block progress command-driven unless the custom block plugin exposes reliable item/block metadata.
+
+## Important Links
 
 - [Repository](https://github.com/Riqqqque/RuinedCollections)
 - [Latest Release](https://github.com/Riqqqque/RuinedCollections/releases/latest)
 - [License](https://github.com/Riqqqque/RuinedCollections/blob/main/LICENSE)
+- [Architecture](Architecture)
