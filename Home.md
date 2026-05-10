@@ -18,7 +18,7 @@ RuinedCollections is a configurable Paper collections plugin for Minecraft serve
 | Add rewards | [Rewards](Rewards) |
 | Diagnose plugin issues | [Diagnostics](Diagnostics) |
 | Customize the menu | [Menus](Menus) |
-| Use PlaceholderAPI | [Placeholders](Placeholders) |
+| Use PlaceholderAPI and leaderboard placeholders | [Placeholders](Placeholders) |
 | Move or back up data | [Storage and Migrations](Storage-and-Migrations) |
 | Use custom items or blocks | [Custom Items and Blocks](Custom-Items-and-Blocks) |
 | Run this on a bigger server | [Performance and Safety](Performance-and-Safety) |
@@ -36,7 +36,7 @@ RuinedCollections is a configurable Paper collections plugin for Minecraft serve
 | Custom blocks | Manual progress and external command workflows |
 | Storage | SQLite for small servers, MySQL/MariaDB for large servers |
 | Admin tools | Validate, reload, create, delete, edit progress, export, import |
-| Integrations | PlaceholderAPI, Vault, command-based LuckPerms support |
+| Integrations | PlaceholderAPI leaderboards, Vault, command-based LuckPerms support |
 
 ## Fastest Working Setup
 
