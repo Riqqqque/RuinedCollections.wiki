@@ -2,11 +2,11 @@
 
 [![Release](https://img.shields.io/github/v/release/Riqqqque/RuinedCollections?label=release)](https://github.com/Riqqqque/RuinedCollections/releases/latest)
 [![Download](https://img.shields.io/badge/download-jar-2ea44f)](https://github.com/Riqqqque/RuinedCollections/releases/latest/download/RuinedCollections.jar)
-[![Paper](https://img.shields.io/badge/Paper-1.21%2B-2f3136)](https://papermc.io/)
+[![Paper/Folia](https://img.shields.io/badge/Paper%2FFolia-1.21%2B-2f3136)](https://papermc.io/)
 [![Java](https://img.shields.io/badge/Java-21%2B-b07219)](https://adoptium.net/)
 [![License](https://img.shields.io/badge/license-free%20use%2C%20no%20resale-blue)](https://github.com/Riqqqque/RuinedCollections/blob/main/LICENSE)
 
-RuinedCollections is a configurable Paper collections plugin for Minecraft servers that want SkyBlock-style progression without getting trapped in one fixed setup.
+RuinedCollections is a configurable Paper and Folia collections plugin for Minecraft servers that want SkyBlock-style progression without getting trapped in one fixed setup.
 
 ## Start Here
 
