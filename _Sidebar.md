@@ -16,6 +16,7 @@
 - [Performance and Safety](Performance-and-Safety)
 - [Troubleshooting](Troubleshooting)
 - [Architecture](Architecture)
+- [Ruined Ecosystem Parity](Ruined-Ecosystem-Parity)
 
 ## Project
 
