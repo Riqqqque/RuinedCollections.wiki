@@ -16,6 +16,7 @@ RuinedCollections is a configurable Paper collections plugin for Minecraft serve
 | Copy working examples | [Collection Examples](Collection-Examples) |
 | Learn admin commands | [Commands](Commands) |
 | Add rewards | [Rewards](Rewards) |
+| Diagnose plugin issues | [Diagnostics](Diagnostics) |
 | Customize the menu | [Menus](Menus) |
 | Use PlaceholderAPI | [Placeholders](Placeholders) |
 | Move or back up data | [Storage and Migrations](Storage-and-Migrations) |
@@ -30,6 +31,7 @@ RuinedCollections is a configurable Paper collections plugin for Minecraft serve
 | Collection goals | From tiny starter goals to billion-scale grinds |
 | Progress sources | Block break, entity kill, item pickup, craft, fish, manual |
 | Rewards | Messages, broadcasts, commands, Vault economy |
+| Diagnostics | Rotating file logs, in-game tail command, debug categories |
 | Custom items | Material, custom model data, display name, persistent data |
 | Custom blocks | Manual progress and external command workflows |
 | Storage | SQLite for small servers, MySQL/MariaDB for large servers |

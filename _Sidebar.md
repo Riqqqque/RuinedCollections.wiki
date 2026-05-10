@@ -7,6 +7,7 @@
 - [Collection Examples](Collection-Examples)
 - [Commands](Commands)
 - [Rewards](Rewards)
+- [Diagnostics](Diagnostics)
 - [Menus](Menus)
 - [Placeholders](Placeholders)
 - [Storage and Migrations](Storage-and-Migrations)
