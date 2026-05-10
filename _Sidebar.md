@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Installation](Installation)
+- [Compatibility](Compatibility)
 - [Configuration](Configuration)
 - [Collections](Collections)
 - [Collection Examples](Collection-Examples)
