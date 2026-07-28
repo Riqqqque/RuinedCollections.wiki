@@ -44,6 +44,8 @@ flowchart TD
 5. The async flush writes batched progress to SQL.
 6. Shutdown flushes pending progress before the plugin disables.
 
+Player-session and export reads wait for writes that were queued first. Leaderboard reads stay on the parallel read pool and use their normal refresh cache.
+
 ## Reward Flow
 
 1. Progress reaches a tier goal.
@@ -66,6 +68,6 @@ SQLite is simple for smaller servers. MySQL/MariaDB is better for larger servers
 
 ## Paper And Folia
 
-The plugin keeps the release runtime target at Paper `1.21-R0.1-SNAPSHOT` and `api-version: '1.21'` for the Paper/Folia `1.21` through `26.1.2` support range. Compatibility builds can override `paper.api.version` to compile-check against newer Paper API versions.
+The plugin keeps the release runtime target at Paper `1.21-R0.1-SNAPSHOT` and `api-version: '1.21'` for the Paper/Folia `1.21` through `26.2` support range. Compatibility builds can override `paperApiVersion` to compile-check against newer Paper API versions.
 
 On Paper, scheduled work uses Bukkit's normal scheduler. On Folia, async work uses the async scheduler, plugin-wide tasks use the global region scheduler, and player-facing work such as menus, reward checks, and player messages uses the player's entity scheduler.

@@ -18,9 +18,11 @@
 - [Troubleshooting](Troubleshooting)
 - [Architecture](Architecture)
 - [Ruined Ecosystem Parity](Ruined-Ecosystem-Parity)
+- [Release Notes](Release-Notes)
 
 ## Project
 
 - [Download](https://github.com/Riqqqque/RuinedCollections/releases/latest)
+- [Modrinth](https://modrinth.com/plugin/ruinedcollections)
 - [Source](https://github.com/Riqqqque/RuinedCollections)
 - [License](https://github.com/Riqqqque/RuinedCollections/blob/main/LICENSE)

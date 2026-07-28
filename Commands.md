@@ -88,6 +88,8 @@ Example:
 /rc info oak_log
 ```
 
+This shows the collection set, permission gate, hidden-until-progress setting, source count, and tier goals.
+
 ### Open Menu
 
 ```text
@@ -136,7 +138,7 @@ Example:
 /rc create oak_log OAK_LOG &6Oak Log
 ```
 
-This creates a new collection file with starter tiers and a block break source.
+This creates a new collection file with starter tiers. Block materials use a block-break source; non-block materials use an item-pickup source.
 
 Collection ids must be 1-64 lowercase letters, numbers, underscores, or hyphens.
 
@@ -256,3 +258,5 @@ ruinedcollections.admin.diagnostics
 ruinedcollections.menu
 ruinedcollections.view
 ```
+
+Collection files can also define their own permission node with `permission: some.node`. Those nodes are intentionally dynamic, so they do not need to be listed in `plugin.yml`.
